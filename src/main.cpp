@@ -5,6 +5,7 @@
 #include "common.h"
 #include <iostream>
 #include <iomanip>
+#include <sstream>
 #include <csignal>
 #include <sys/event.h>
 #include <unistd.h>

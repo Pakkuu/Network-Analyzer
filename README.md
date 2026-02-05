@@ -164,7 +164,7 @@ Network-Analyzer/
 ### Performance Monitor
 - Per-core CPU usage via Mach `host_processor_info`
 - Memory statistics via `host_statistics64` (VM subsystem)
-- Real-time packet/bandwidth rate calculation
+- Real-time packet and bandwidth rate calculation
 
 ### Event Loop
 - kqueue for efficient I/O multiplexing
